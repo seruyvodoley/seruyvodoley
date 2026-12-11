@@ -101,7 +101,7 @@ The FlySwarm image is a real application screenshot; EvidenceRAG uses an illustr
 </td>
 <td width="33%" valign="top">
 <h2>💼 Experience</h2>
-<p><strong>Teaching Assistant</strong><br/>Department of Software Engineering<br/>Siberian Federal University<br/>Since September 2026</p>
+<p><strong>Teacher</strong><br/>Department of Software Engineering<br/>Siberian Federal University<br/>Since September 2026</p>
 <p>Practical classes, software engineering and student project work.</p>
 </td>
 <td width="33%" valign="top">
